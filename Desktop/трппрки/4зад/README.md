@@ -1,1 +1,1 @@
-There's something written. Maybe
+There's nothing written. Certainly 
